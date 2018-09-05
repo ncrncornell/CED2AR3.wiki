@@ -4,7 +4,7 @@ Artifacts are deployed to Maven Central where possible. We have automated this p
 
 1. Make sure you are a developer registered with Sonatype for the `edu.cornell.ncrn` groupId. This can be accomplished on the Sonatype issue tracker, with the original issue listing the [developers](https://issues.sonatype.org/browse/OSSRH-41156?focusedCommentId=493857&page=com.atlassian.jira.plugin.system.issuetabpanels%3Acomment-tabpanel#comment-493857) at the time of initial release.
 2. Follow the instructions for [creating PGP keys](https://central.sonatype.org/pages/working-with-pgp-signatures.html) (typically using GPG) and creating a [settings.xml](https://central.sonatype.org/pages/apache-maven.html). On Brandon's system, `settings.xml` is a link to `sonatype.xml`: `/home/brandon/.m2/settings.xml -> /home/brandon/.m2/sonatype.xml`; some software expects other filenames, but the same content.
-3. **After** publishing (`mvn deploy`) to central repository using instructions below, create a github release, by clicking edit on the last release to copy release notes, then editing them as necessary to update for the new release adding any changes of note and linking to the new version of the artifacts on maven central.
+3. **After** publishing (`mvn deploy`) to the central repository using instructions below, create a github release, by clicking edit on the last release to copy release notes, then editing them as necessary to update for the new release adding any changes of note and linking to the new version of the artifacts on maven central.
 
 # Maven Instructions
 

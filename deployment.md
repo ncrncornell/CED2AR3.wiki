@@ -12,6 +12,10 @@ For repositories using the maven build system, you should be able to just run `m
 
 If all else fails, the [top-level overview](https://maven.apache.org/repository/guide-central-repository-upload.html) of the publishing process may be a good resource.
 
+## Artifact location
+
+Artifacts should be located at https://repo.maven.apache.org/maven2/edu/cornell/ncrn/ced2ar/
+
 ##  Known repositories
 
 ### v3
